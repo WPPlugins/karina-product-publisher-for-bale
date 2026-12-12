@@ -1,0 +1,548 @@
+# Copyright (C) 2026 Mohsen Hasanpour
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Karina Product Publisher for Bale 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/karina-product-publisher-for-bale\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-15T18:34:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: karina-product-publisher-for-bale\n"
+
+#. Plugin Name of the plugin
+#: src/Controllers/Admin/SettingsController.php:126
+#: views/admin/settings-page.php:53 karina-product-publisher-for-bale.php
+msgid "Karina Product Publisher for Bale"
+msgstr ""
+
+#: karina-product-publisher-for-bale.php:36
+msgid "Karina Product Publisher for Bale is the new version of Balepress. Deactivate and delete Balepress; your settings are kept. Until then, Karina Product Publisher for Bale does nothing."
+msgstr ""
+
+#: src/Controllers/Admin/BulkActionController.php:94
+msgid "Send to Bale channel"
+msgstr ""
+
+#: src/Controllers/Admin/BulkActionController.php:121
+#: src/Services/ProductSender.php:127 views/admin/meta-box.php:25
+msgid "Karina Product Publisher for Bale is disabled or the bot token and channel ID are not set."
+msgstr ""
+
+#: src/Controllers/Admin/ConnectionTestController.php:81
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Controllers/Admin/ConnectionTestController.php:93
+msgid "Please enter the bot token."
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Controllers/Admin/ConnectionTestController.php:102
+#, php-format
+msgid "The bot token is not valid: %s"
+msgstr ""
+
+#. translators: %s: bot name.
+#: src/Controllers/Admin/ConnectionTestController.php:107
+#, php-format
+msgid "Connected to the bot: %s"
+msgstr ""
+
+#: src/Controllers/Admin/ConnectionTestController.php:110
+msgid "The channel ID is empty, so channel access was not checked."
+msgstr ""
+
+#. translators: 1: channel ID, 2: error message.
+#: src/Controllers/Admin/ConnectionTestController.php:119
+#, php-format
+msgid "The bot cannot access the channel \"%1$s\": %2$s"
+msgstr ""
+
+#. translators: %s: channel title.
+#: src/Controllers/Admin/ConnectionTestController.php:127
+#, php-format
+msgid "Channel found: %s"
+msgstr ""
+
+#. translators: %s: site name.
+#: src/Controllers/Admin/ConnectionTestController.php:131
+#, php-format
+msgid "✅ Karina Product Publisher for Bale test message from %s"
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Controllers/Admin/ConnectionTestController.php:138
+#, php-format
+msgid "Sending the test message failed: %s"
+msgstr ""
+
+#: src/Controllers/Admin/ConnectionTestController.php:144
+msgid "The test message was sent successfully."
+msgstr ""
+
+#: src/Controllers/Admin/NoticeController.php:58
+msgid "Karina Product Publisher for Bale:"
+msgstr ""
+
+#: src/Controllers/Admin/ProductMetaBoxController.php:72
+#: views/admin/settings-page.php:220 views/admin/settings-page.php:221
+msgid "Bale channel"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:125
+msgid "Karina Product Publisher for Bale settings"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:206
+msgid "Checking the connection…"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:207
+msgid "Sending the test message…"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:208
+msgid "The request failed. Please try again."
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:209
+msgid "Replace the current template with the default template?"
+msgstr ""
+
+#. translators: 1: number of characters, 2: caption limit.
+#: src/Controllers/Admin/SettingsController.php:211
+#, php-format
+msgid "%1$s / %2$s characters"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:212
+msgid "Longer than a photo caption: the text will be sent as a separate message after the photo."
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:213
+#: views/admin/settings-page.php:97
+msgid "Show token"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:214
+msgid "Hide token"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:231
+msgid "Settings"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:247
+msgid "Disabled"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:254
+msgid "Not configured"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php:260
+msgid "Active"
+msgstr ""
+
+#: src/Models/Settings.php:86
+msgid ""
+"*{title}*\n"
+"\n"
+"💰 Price: {price}\n"
+"\n"
+"{short_description}\n"
+"\n"
+"🛒 Order: {link}\n"
+"\n"
+"{hashtags}"
+msgstr ""
+
+#: src/Models/Settings.php:95
+msgid "View product"
+msgstr ""
+
+#: src/Plugin.php:122
+msgid "Karina Product Publisher for Bale requires WooCommerce to be installed and active."
+msgstr ""
+
+#: src/Services/BaleClient.php:124
+msgid "The image file is not readable."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Services/BaleClient.php:251
+#, php-format
+msgid "Unexpected response from Bale (HTTP %d)."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Services/BaleClient.php:261
+#, php-format
+msgid "Unknown error (HTTP %d)."
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:79
+msgid "Clothing"
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:80
+msgid "New arrivals"
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:84
+msgid "Sample product"
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:91
+msgid "A short description of the product appears here."
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:92
+msgid "The full description of the product appears here."
+msgstr ""
+
+#: src/Services/PreviewDataProvider.php:96
+msgid "In stock"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:51
+msgid "Product name"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:52
+msgid "Current price (or price range)"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:53
+msgid "Regular price"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:54
+msgid "Sale price"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:55
+msgid "SKU"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:56
+msgid "Product link"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:57
+msgid "Short product link"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:58
+msgid "Short description"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:59
+msgid "Full description"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:60
+msgid "Categories"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:61
+msgid "Tags"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:62
+msgid "Categories and tags as hashtags"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:63
+msgid "Stock status"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:64
+msgid "Site name"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:65
+msgid "Site address"
+msgstr ""
+
+#: src/Services/ProductMessageBuilder.php:66
+msgid "Product ID"
+msgstr ""
+
+#. translators: Separator between items of a list, e.g. categories.
+#: src/Services/ProductMessageBuilder.php:134
+msgctxt "list separator"
+msgid ", "
+msgstr ""
+
+#: src/Services/ProductSender.php:120
+msgid "Product not found."
+msgstr ""
+
+#: src/Services/ProductSender.php:131
+msgid "Only published products can be sent."
+msgstr ""
+
+#. translators: %s: number of products.
+#: src/Services/ResultReporter.php:56
+#, php-format
+msgid "%s product was sent to the Bale channel."
+msgid_plural "%s products were sent to the Bale channel."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: product name, 2: error message.
+#: src/Services/ResultReporter.php:66
+#, php-format
+msgid "Sending \"%1$s\" to the Bale channel failed: %2$s"
+msgstr ""
+
+#. translators: %s: number of products.
+#: src/Services/ResultReporter.php:76
+#, php-format
+msgid "%s more product failed to send."
+msgid_plural "%s more products failed to send."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of products.
+#: src/Services/ResultReporter.php:87
+#, php-format
+msgid "%s product was skipped because it is not published or you cannot edit it."
+msgid_plural "%s products were skipped because they are not published or you cannot edit them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/admin/meta-box.php:26
+msgid "Open settings"
+msgstr ""
+
+#: views/admin/meta-box.php:33
+msgid "Send to Bale channel on save"
+msgstr ""
+
+#: views/admin/meta-box.php:40
+msgid "Tick this box to send the product to the channel again when you update it."
+msgstr ""
+
+#: views/admin/meta-box.php:42
+msgid "This product will be sent automatically when it is published."
+msgstr ""
+
+#: views/admin/meta-box.php:44
+msgid "Automatic sending on publish is off. Tick this box to send the product when you publish it."
+msgstr ""
+
+#. translators: %s: date and time.
+#: views/admin/meta-box.php:53
+#, php-format
+msgid "Last sent: %s"
+msgstr ""
+
+#. translators: %s: error message.
+#: views/admin/meta-box.php:62
+#, php-format
+msgid "Last error: %s"
+msgstr ""
+
+#: views/admin/settings-page.php:54
+msgid "Send your WooCommerce products to a Bale messenger channel."
+msgstr ""
+
+#: views/admin/settings-page.php:79
+msgid "Channel connection"
+msgstr ""
+
+#: views/admin/settings-page.php:80
+msgid "Connect your Bale bot to the channel."
+msgstr ""
+
+#: views/admin/settings-page.php:84
+msgid "Enable sending products to Bale"
+msgstr ""
+
+#: views/admin/settings-page.php:84
+msgid "Turn off to pause all sending without losing your settings."
+msgstr ""
+
+#: views/admin/settings-page.php:88
+msgid "Bot token"
+msgstr ""
+
+#: views/admin/settings-page.php:90
+msgid "Saved"
+msgstr ""
+
+#: views/admin/settings-page.php:101
+msgid "Create a bot with @botfather in Bale and paste its token here."
+msgstr ""
+
+#: views/admin/settings-page.php:103
+msgid "A token is saved. Leave the field empty to keep it."
+msgstr ""
+
+#: views/admin/settings-page.php:109
+msgid "Channel ID"
+msgstr ""
+
+#: views/admin/settings-page.php:114
+msgid "Channel username such as @my_channel, or its numeric ID. The bot must be an admin of the channel."
+msgstr ""
+
+#: views/admin/settings-page.php:121
+msgid "Test connection"
+msgstr ""
+
+#: views/admin/settings-page.php:125
+msgid "Send test message"
+msgstr ""
+
+#: views/admin/settings-page.php:128
+msgid "Uses the values typed above, even before saving."
+msgstr ""
+
+#: views/admin/settings-page.php:138
+msgid "Sending"
+msgstr ""
+
+#: views/admin/settings-page.php:139
+msgid "Choose when products are sent to the channel."
+msgstr ""
+
+#: views/admin/settings-page.php:144
+msgid "Send products automatically when they are published"
+msgstr ""
+
+#: views/admin/settings-page.php:144
+msgid "Also applies to scheduled products when they go live."
+msgstr ""
+
+#: views/admin/settings-page.php:145
+msgid "Tick \"Send to Bale channel on save\" by default on the product edit screen"
+msgstr ""
+
+#: views/admin/settings-page.php:145
+msgid "Every product edit screen has this checkbox in the \"Bale channel\" box. When it is ticked, updating a published product sends it to the channel again."
+msgstr ""
+
+#: views/admin/settings-page.php:154
+msgid "Message"
+msgstr ""
+
+#: views/admin/settings-page.php:155
+msgid "Design the post that appears in the channel."
+msgstr ""
+
+#: views/admin/settings-page.php:161
+msgid "Message template"
+msgstr ""
+
+#: views/admin/settings-page.php:164
+msgid "Restore the default template"
+msgstr ""
+
+#: views/admin/settings-page.php:172
+msgid "Placeholders"
+msgstr ""
+
+#: views/admin/settings-page.php:173
+msgid "Click a placeholder to insert it. Lines whose placeholders are all empty are removed. Bale supports Markdown: *bold*, _italic_ and [text](link)."
+msgstr ""
+
+#: views/admin/settings-page.php:184
+msgid "Send the product image with the message"
+msgstr ""
+
+#: views/admin/settings-page.php:184
+msgid "The featured image is uploaded together with the text."
+msgstr ""
+
+#: views/admin/settings-page.php:185
+msgid "Add a button that opens the product page"
+msgstr ""
+
+#: views/admin/settings-page.php:188
+msgid "Button label"
+msgstr ""
+
+#: views/admin/settings-page.php:192
+msgid "Show prices with Persian digits (۰۱۲۳۴۵۶۷۸۹)"
+msgstr ""
+
+#: views/admin/settings-page.php:202
+msgid "Live preview"
+msgstr ""
+
+#. translators: %s: product name.
+#: views/admin/settings-page.php:207
+#, php-format
+msgid "Based on your latest product: %s"
+msgstr ""
+
+#: views/admin/settings-page.php:209
+msgid "Based on sample data. Publish a product to preview real data."
+msgstr ""
+
+#: views/admin/settings-page.php:237
+msgid "The preview is approximate; Bale may show it slightly differently."
+msgstr ""
+
+#: views/admin/settings-page.php:244
+msgid "Quick start"
+msgstr ""
+
+#: views/admin/settings-page.php:248
+msgid "Create a bot with @botfather in Bale and copy its token."
+msgstr ""
+
+#: views/admin/settings-page.php:249
+msgid "Add the bot to your channel as an admin."
+msgstr ""
+
+#: views/admin/settings-page.php:250
+msgid "Enter the token and channel ID, then test the connection."
+msgstr ""
+
+#: views/admin/settings-page.php:251
+msgid "Publish a product, or send existing ones from the Products list with the \"Send to Bale channel\" bulk action."
+msgstr ""
+
+#: views/admin/settings-page.php:255
+msgid "Go to products"
+msgstr ""
+
+#: views/admin/settings-page.php:264
+msgid "You have unsaved changes."
+msgstr ""
+
+#: views/admin/settings-page.php:266
+msgid "Save settings"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: karina-product-publisher-for-bale.php
+msgid "https://karinaco.net/"
+msgstr ""
+
+#. Description of the plugin
+#: karina-product-publisher-for-bale.php
+msgid "Send WooCommerce products to a Bale messenger channel automatically on publish, on update, or in bulk."
+msgstr ""
+
+#. Author of the plugin
+#: karina-product-publisher-for-bale.php
+msgid "Mohsen Hasanpour"
+msgstr ""
+
+#. Author URI of the plugin
+#: karina-product-publisher-for-bale.php
+msgid "https://mohsen-hasanpour.ir"
+msgstr ""
+
+#: src/Controllers/Admin/SettingsController.php
+msgid "Product Publisher for Bale"
+msgstr ""
